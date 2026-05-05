@@ -1,0 +1,821 @@
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --header-height:70px;
+    --title-font-size: 52px;
+    --main-color: #2499ef;
+}
+
+.textBlue {
+    color: var(--main-color);
+}
+
+.bgBlue {
+    background-color: var(--main-color);
+}
+
+.bgGray {
+    background-color: #f9f9f9;
+}
+
+.container {
+    max-width: 1400px;
+    padding: 40px 25px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.sectionTitle::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: var(--main-color);
+    margin-top: 10px;
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    height: var(--header-height);
+    background-color: white;
+    z-index: 10;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.headerContent {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 25px;
+}
+
+.logo {
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+}
+
+.ulSearch {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.ulSearch > div {
+    display: flex;
+    align-items: center;
+}
+
+.ulSearch i {
+    color: white;
+    padding: 6px 5px;
+    display: flex;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    height: var(--header-height);
+}
+
+.menu > li:hover {
+    cursor: pointer;
+}
+
+.menu > li {
+    display: flex;
+    align-items: center;
+    border-top: 2px solid transparent;
+}
+
+.menu > li:hover, .active{
+    color: var(--main-color);
+    border-top-color: var(--main-color) !important;
+}
+
+main {
+    padding-top: var(--header-height);
+}
+
+.mainSection {
+    background-image: url("./images/background-photo.webp");
+    height: calc(100vh - var(--header-height));
+    background-size: cover;
+    display: flex;
+}
+
+.mainSectionBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.text-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.text-block h1 {
+    font-size: 72px;
+    text-align: center;
+}
+
+.text-block p {
+    font-size: 28px;
+}
+
+.text-block button {
+    border: none;
+    padding: 15px 20px;
+    border-radius: 3px;
+}
+
+.text-block button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.text-block button:active {
+    transform: scale(0.95);
+}
+
+.forList {
+    display: flex;
+    font-size: 40px;
+    gap: 15px;
+    position: absolute;
+    bottom: 20px;
+}
+
+.blockDescriptionBox {
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.blockDescriptionBox .container {
+    justify-content: center;
+    gap: 20px;
+}
+
+.blockDescriptionBox .cardBox > i {
+    font-size: 42px;
+}
+
+.cardBox {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 15px;
+}
+
+.cardBox:hover {
+    cursor: pointer;
+    background: #2499ef10;
+    border-radius: 5px;
+}
+
+.cardBox h2 {
+    font-size: 42px;
+}
+
+.cardBox h3 {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.cardBox > div {
+    color: gray;
+    font-size: 20px;
+}
+
+.infoBlock {
+    display: flex;
+    align-items: center;
+}
+
+.infoBlockBox {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}   
+
+.infoBlockText {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-evenly;
+    background-color: white;
+    box-shadow: 1px 1px 2px gray;
+}
+
+.infoBlockTextIcons {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.infoBlockTextIcons > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+}
+
+.infoBlockTextIcons > div i {
+    font-size: 26px;
+}
+
+.infoBlockTextLorem {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 15px;
+}
+
+.videoImage {
+    position: relative;
+    padding-bottom: 56.25%;
+    box-shadow: 6px 5px 5px gray;
+}
+
+.videoImage iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.infoBlockTextIcons > div:hover {
+    background-color: var(--main-color);
+    cursor: pointer;
+    color: white;
+}
+
+.sectionTitle {
+    font-size: var(--title-font-size);
+}
+
+.serviceBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.serviceBox {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 20px;
+}
+
+.serviceBox i {
+    font-size: 46px;
+}
+
+.serviceBox > div {
+    display: flex;
+    gap: 10px;
+}
+
+.servicesCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.servicesCard > p {
+    color: gray;
+}
+
+.portfolioBox {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.portfolioBoxHeader {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.portfolioBoxHeader > div{
+    align-self: self-end;
+}
+
+
+.btnBox {
+    display: flex;
+    gap: 15px;
+}
+
+.btnBox button {
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.btnBox button:hover {
+    background-color: var(--main-color);
+    cursor: pointer;
+    color: white;
+}
+
+.portfolioImages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolioImages img {
+    transition: transform 0.5s ease;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.portfolioImages img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.exploreBtn > button {
+    border: none;
+    padding: 15px 25px;
+    color: white;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.exploreBtn > button:hover {
+    cursor: pointer;
+    box-shadow: 1px 2px 6px #0e6aac;
+}
+
+.exploreBtn button:active {
+    transform: scale(0.95);
+}
+
+.exploreBtn {
+    display: flex;
+    justify-content: center;
+}
+
+.ourTeamBox {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.membersCardsBlock {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.membersCard {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 3px 5px gray;
+}
+
+.membersCard > img {
+    width: 100%;
+    height: 400px;
+    transition: transform 1s ease-in;
+}
+
+.membersCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.iconsBlock {
+    color: gray;
+    font-size: 22px;
+    display: flex;
+    gap: 10px;
+}
+
+.membersCard > div {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feedBacksBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    gap: 35px;
+    color: white;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.info > img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    transition: transform 1s;
+}
+
+.info > img:hover {
+    transform: rotate(358deg);
+    cursor: pointer;
+}
+
+.info > span {
+    color: #81c3f1;
+}
+
+.feedBacksBox > p {
+    width: 70%;
+    text-align: center;
+}
+
+.custumersBox {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.custumersBox img:hover {
+    box-shadow: 2px 2px 5px black;
+    cursor: pointer;
+}
+
+.storiesCardsBlock {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.storiesCard {
+    display: flex;
+    box-shadow: 5px 3px 5px gray;
+    flex-direction: column;
+    border: rgb(175, 175, 175, 30%) 1px solid;
+}
+
+.storiesCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.storyCommentBlock {
+    border-top: rgb(175, 175, 175) 1px solid;
+    display: flex;
+    padding: 10px 0;
+    justify-content: space-between;
+}
+
+.storyCommentBlock img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.storyCommentBlock img:hover {
+    transform: translateX(5px);
+}
+
+.storiesCard > img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.storiesCard > div {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.storiesCard > div > h2 {
+    font-size: 28px;
+}
+
+.storiesCard > div > p {
+    color: gray;
+}
+
+.contactUsBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.contactInfo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.contactPersonalInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contactPersonalInfo > div {
+    display: flex;
+    gap: 15px;
+}
+
+.contactPersonalInfo > div > p {
+    display: flex;
+    align-items: center;
+}
+
+.contactPersonalInfo > p {
+    color: rgb(87, 84, 84);
+}
+
+.contactIcon{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.sendMessage {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 35px;
+}
+
+.sendMessage input {
+    width: 100%;
+    padding: 20px;
+    border: none;
+    border-bottom: 1px solid rgb(218, 211, 211);
+    background-color: transparent;
+    font-size: 18px;
+}
+
+.sendMessage button {
+    padding: 15px 20px;
+    border: none;
+    color: white;
+    opacity: 0.5;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.sendMessage button:hover {
+    opacity: 1;
+}
+
+.sendMessage button:active {
+    transform: scale(0.92);
+}
+
+.footerBox {
+    color: white;
+    background-color: rgb(49, 47, 47);
+}
+
+.footerLinks {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footerColumn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.footerColumn h1 {
+    font-size: 32px;
+}
+
+.socials {
+    display: flex;
+    opacity: 0.6;
+    list-style: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.socials > div {
+    background-color: rgb(77, 75, 75);
+    padding: 12px 15px;
+}
+
+.footerList {
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footerUlColumn {
+    display: grid;
+    gap:30px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.pageInfo {
+    background-color: black;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.gallery img {
+    width: 260px;
+    height: 200px;
+}
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 900px;
+    }
+
+     .membersCardsBlock {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .sectionTitle {
+        font-size: 32px;
+    }
+    
+    .custumersBox {
+        gap: 20px;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .btnBox {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 992px) {
+    
+    .blockDescriptionBox {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contactInfo {
+        gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    .portfolioBoxHeader {
+        flex-direction: column;
+    }
+
+    .portfolioImages {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .storiesCardsBlock{
+        grid-template-columns: 1fr;
+    }
+
+    .cardBox h2 {
+        font-size: 18px;
+    }
+
+    .cardBox div {
+        font-size: 16px;
+    }
+
+    .custumersBox {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .custumersBox img{
+        width: 100%;
+     }
+
+    .sectionTitle {
+        font-size: 26px;
+    }
+    .infoBlockBox {
+        grid-template-columns: 1fr;
+    }
+    
+    .footerLinks {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu {
+        gap: 8px;
+    }
+
+    .text-block h1 {
+        font-size: 40px;
+    }
+   
+    .text-block p {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .portfolioImages {
+        gap: 20px;
+    }
+
+    .serviceBox {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footerLinks {
+        grid-template-columns: 1fr;
+    }
+
+    .footerColumn{
+        gap: 15px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .custumersBox {
+        grid-template-columns: 1fr;
+    }
+    
+    .socials{
+        justify-content: start;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .membersCardsBlock, .portfolioImages {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .menu {
+        font-size: 12px;
+    }
+
+    .serviceBox {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .cardBox h2 {
+        font-size: 18px;
+    }
+
+    .blockDescriptionBox {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .cardBox > div {
+        font-size: 12px;
+    }
+
+    .sendMessage {
+        align-items: center;
+    }
+    
+    .btnBox {
+        flex-wrap: wrap;
+    }
+
+    .btnBox button {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    .infoBlockTextIcons {
+        flex-wrap: wrap;
+    }
+}
